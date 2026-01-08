@@ -1,0 +1,36 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+	background: #333;
+	min-height: 100vh;	
+	overflow: hidden;
+}
+.box{
+	width: 250px;
+	height: 250px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	flex-direction: column;
+}
+.box h2{
+	font-family: monospace;
+	font-weight: bold;
+	font-size: 1.4em;
+	color: #0f0;
+	border-bottom: 1px solid #0f0;
+	letter-spacing: 0.1em;
+}
+.box img{
+	width: 100%;
+	height: 100%;
+}
+.img1{
+	box-shadow: 1px 1px 20px #0f0;
+}
+.img2{
+	filter: drop-shadow(1px 1px 20px #0f0);
+}
